@@ -1,0 +1,12 @@
+{
+  "name": "pptx-ts-factory-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -w @pptx-factory/core build && npm run -w @pptx-factory/react build",
+    "clean": "npm run -w @pptx-factory/core clean && npm run -w @pptx-factory/react clean"
+  }
+}
